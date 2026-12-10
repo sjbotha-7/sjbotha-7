@@ -6,4 +6,4 @@ Computer Science student at the University of Central Florida (class of 2030), i
 
 **Looking for:** Summer 2027 software engineering and quant internships
 
-**Reach me:** [LinkedIn](https://www.linkedin.com/in/sj-botha-2b75523a6)
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/sjbotha)
